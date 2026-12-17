@@ -12,6 +12,7 @@ public static class TechLevelerMod
 		var harmony = new Harmony("bambaryla.techleveler");
 		harmony.PatchAll();
 		YartCompat.Init(harmony);
+		LfsResearchCompat.Init(harmony);
 		AddResearchBenchTab();
 	}
 

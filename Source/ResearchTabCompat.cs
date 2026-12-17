@@ -6,7 +6,8 @@ using Verse;
 namespace TechLeveler;
 
 // Opens the research window on a project and selects it. Vanilla, Fluffy's ResearchTree and Nice Research Tab
-// replace the window class; the latter two are reached by reflection (no hard dependency on their assemblies).
+// replace the window class; the latter two are reached by reflection (no hard dependency on their assemblies). UI Rethemed - Research keeps the
+// vanilla class and follows its Select.
 // Nice Research Tab builds its tree widget and nodes after the tab opens, so a failed attempt is retried every
 // frame (see Update) until it works or the tab is closed.
 public static class ResearchTabCompat
